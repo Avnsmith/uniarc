@@ -50,3 +50,4 @@ export function getDomainId(chainName: string): number {
   return domain;
 }
 
+
