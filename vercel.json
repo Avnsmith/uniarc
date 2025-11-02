@@ -2,12 +2,7 @@
   "buildCommand": "npm run build",
   "devCommand": "npm run dev",
   "installCommand": "npm install --legacy-peer-deps",
-  "framework": "nextjs",
-  "env": {
-    "NEXT_PUBLIC_ARC_RPC_URL": "@arc_rpc_url",
-    "NEXT_PUBLIC_WALLETCONNECT_PROJECT_ID": "@walletconnect_project_id",
-    "NEXT_PUBLIC_BRIDGE_CONTRACT_ADDRESS": "@bridge_contract_address"
-  }
+  "framework": "nextjs"
 }
 
 
